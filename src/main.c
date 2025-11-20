@@ -1,4 +1,15 @@
-/* micro:bit V2 — Botones A/B (notify) + Temperatura (display, read, notify) */
+/*
+   Proyecto: BLE
+   Descripción:
+ El programa recapitula las pqueñas practicas hechas con los dos botones; A y B con la función notifiable y
+ también la función readable para la temperatura. Así pues también cuenta con el indicador de la temperatura 
+ mostrado en la matriz de Leds.
+
+   Integrantes:
+   - Jaime Garza Chavez
+   - Juan Adrián Méndez Espinosa
+   - Ángel Alejandro Cano Vergara
+*/
 
 #include <zephyr/kernel.h>
 #include <zephyr/device.h>
